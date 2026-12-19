@@ -26,3 +26,4 @@ TIL/
 
 - [2026-12-17](2026/12/2026-12-17.md) — Lingua Space 단어 팩 기능, README 영어판, 배포 후보 조사
 - [2026-12-18](2026/12/2026-12-18.md) — EXPLAIN 읽는 순서, 인덱스가 안 타는 3함정 20만 건 재현 (SQLite)
+- [2026-12-19](2026/12/2026-12-19.md) — N+1 queries: SQL log diagnosis, fetch join vs @EntityGraph vs batch fetch size, paging traps
